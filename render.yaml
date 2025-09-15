@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: n8n-service
+    image:
+      url: docker.io/n8nio/n8n:latest
+    env:
+      - key: DB_TYPE
+        value: postgresdb
+      - key: DB_POSTGRESDB_HOST
+        value: aozntolrzlemmbsffxds.supabase.co
+      - key: DB_POSTGRESDB_PORT
+        value: "5432"
+      - key: DB_POSTGRESDB_DATABASE
+        value: postgres
+      - key: DB_POSTGRESDB_USER
+        value: postgres
+      - key: DB_POSTGRESDB_PASSWORD
+        value: sb_secret_Daz4mWb8WNQ1lVctE85nhg__TvmdyUW
+      - key: N8N_ENCRYPTION_KEY
+        value: b3cT9vXZsE4LmJ7PqH2WkRfNMdY8GxUa
+      - key: WEBHOOK_URL
+        value: https://the-n8n-for-the-crm-and-lead-gen.onrender.com
+      - key: GENERIC_TIMEZONE
+        value: Europe/London
+      - key: TZ
+        value: Europe/London
+    plan: free
